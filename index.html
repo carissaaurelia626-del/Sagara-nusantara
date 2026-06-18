@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sagara Nusantara</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#eef8ff;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(to right,#0077b6,#00b4d8);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+nav{
+    background:#023e8a;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+section{
+    padding:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#0077b6;
+    margin-bottom:15px;
+}
+
+.galeri{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.galeri img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.quiz{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+}
+
+button{
+    background:#0077b6;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#023e8a;
+}
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SAGARA NUSANTARA</h1>
+    <p>Mengenal Keindahan Laut Indonesia dan Kekayaan Baharinya</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#wisata">Wisata</a>
+    <a href="#biota">Biota Laut</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#quiz">Kuis</a>
+</nav>
+
+<section id="tentang">
+<div class="card">
+<h2>Tentang Sagara Nusantara</h2>
+<p>
+Indonesia merupakan negara maritim terbesar di dunia yang memiliki
+lebih dari 17.000 pulau. Laut Indonesia menyimpan berbagai kekayaan
+alam yang luar biasa, mulai dari terumbu karang, ikan hias,
+hingga wisata bahari yang terkenal di dunia.
+</p>
+</div>
+</section>
+
+<section id="wisata">
+<div class="card">
+<h2>Destinasi Wisata Bahari</h2>
+
+<h3>Raja Ampat</h3>
+<p>Terletak di Papua Barat dan terkenal dengan keindahan bawah lautnya.</p>
+
+<h3>Bunaken</h3>
+<p>Taman laut yang memiliki ratusan spesies ikan dan terumbu karang.</p>
+
+<h3>Wakatobi</h3>
+<p>Menjadi salah satu kawasan konservasi laut terbaik di Indonesia.</p>
+
+<h3>Pulau Komodo</h3>
+<p>Selain komodo, pulau ini memiliki pantai dan laut yang sangat indah.</p>
+
+</div>
+</section>
+
+<section id="biota">
+<div class="card">
+<h2>Biota Laut Indonesia</h2>
+
+<ul>
+<li>Penyu Hijau</li>
+<li>Hiu Paus</li>
+<li>Lumba-Lumba</li>
+<li>Ikan Badut (Clown Fish)</li>
+<li>Terumbu Karang</li>
+<li>Dugong</li>
+</ul>
+
+<p>
+Indonesia memiliki salah satu keanekaragaman hayati laut terbesar
+di dunia dan menjadi habitat bagi ribuan spesies laut.
+</p>
+
+</div>
+</section>
+
+<section id="galeri">
+<div class="card">
+<h2>Galeri Laut Indonesia</h2>
+
+<div class="galeri">
+<img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b">
+<img src="https://images.unsplash.com/photo-1582967788606-a171c1080cb0">
+<img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19">
+</div>
+
+</div>
+</section>
+
+<section id="quiz">
+<div class="quiz">
+
+<h2>Kuis Sagara Nusantara</h2>
+
+<p><b>1. Indonesia dikenal sebagai negara?</b></p>
+<input type="radio" name="q1" value="0"> Industri<br>
+<input type="radio" name="q1" value="1"> Maritim<br>
+<input type="radio" name="q1" value="0"> Gurun<br><br>
+
+<p><b>2. Raja Ampat berada di?</b></p>
+<input type="radio" name="q2" value="0"> Jawa Barat<br>
+<input type="radio" name="q2" value="1"> Papua Barat<br>
+<input type="radio" name="q2" value="0"> Bali<br><br>
+
+<p><b>3. Bunaken terkenal karena?</b></p>
+<input type="radio" name="q3" value="1"> Keindahan bawah laut<br>
+<input type="radio" name="q3" value="0"> Gurun pasir<br>
+<input type="radio" name="q3" value="0"> Pegunungan es<br><br>
+
+<p><b>4. Hewan laut terbesar di dunia adalah?</b></p>
+<input type="radio" name="q4" value="1"> Paus Biru<br>
+<input type="radio" name="q4" value="0"> Hiu Putih<br>
+<input type="radio" name="q4" value="0"> Lumba-Lumba<br><br>
+
+<button onclick="cekNilai()">Lihat Nilai</button>
+
+<h3 id="hasil"></h3>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Sagara Nusantara | Proyek TIK Kelas XI</p>
+</footer>
+
+<script>
+function cekNilai(){
+
+let nilai = 0;
+
+let q1 = document.querySelector('input[name="q1"]:checked');
+let q2 = document.querySelector('input[name="q2"]:checked');
+let q3 = document.querySelector('input[name="q3"]:checked');
+let q4 = document.querySelector('input[name="q4"]:checked');
+
+if(q1) nilai += Number(q1.value);
+if(q2) nilai += Number(q2.value);
+if(q3) nilai += Number(q3.value);
+if(q4) nilai += Number(q4.value);
+
+document.getElementById("hasil").innerHTML =
+"Skor Kamu: " + nilai + " dari 4";
+}
+</script>
+
+</body>
+</html>
